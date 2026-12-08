@@ -1,231 +1,30 @@
-/*  Documento CSS para index Materias Primas  */
-@charset "UTF-8";
-
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-nav.navbar {
-    width: 100%;
-    padding: 10px;
-    background: linear-gradient(45deg, rgb(36, 244, 36), rgb(0, 0, 0), rgb(36, 244, 36));
-    position: fixed;
-    z-index: 1;
-}
-
-span {
-    color: antiquewhite;
-}
-
-span:hover {
-    color: darkgray;
-}
-
-.dropdown-toggle {
-    outline: 0;
-}
-
-#contenido {
-    position: fixed;
-    width: 230px;
-    height: 342px;
-    background-color: rgba(00, 00, 00, .90);
-    padding-top: 10px;
-    left: -230px;
-    transition: all 500ms linear;
-    z-index: 3;
-    top: 60px;
-}
-
-#contenido.active {
-    left: 0;
-}
-
-#contenido ul li {
-    text-align: center;
-    padding: 15px 10px;
-    border-bottom: 1px solid rgba(100, 100, 100, .3);
-    list-style: none;
-    color: antiquewhite;
-    margin-left: -50px;
-}
-
-#abrir {
-    background: none;
-    border: none;
-    
-}
-
-.al a:hover {
-    color: darkgray;
-}
-
-.position {
-    position: relative;
-}
- 
-
-.row {
-    max-width: 100%;
-    margin: auto;
-    text-align: center;
-}
-
-nav img {
-    width: 40px;
-}
-
-#section-1 {
-    text-align: center;
-    padding: 300px 0 200px 0;
-}
-
-.fondo {
-    width: 100%;
-    height: 100vh;
-    padding: 40vh;
-    text-align: center;
-    background-image: url('../imagenes/imagen/materiasprimas.jpg');
-    background-repeat: no-repeat;
-    background-size: cover;
-    position: fixed;
-    z-index: -1;
-}
-
-.title {
-    align-items: center;
-    color: #fff;
-    border-radius: 5px;
-}
-
-.title h1 {
-    font-size: 60px;
-    font-family: Algerian;
-    text-shadow: 5px 5px 5px rgb(45, 45, 251);
-}
-
-.title_1 h1 {
-    align-items: center;
-    color: #000;
-    border-radius: 5px;
-    font-size: 60px;
-    font-family: Algerian;
-    text-shadow: 5px 5px 5px rgb(45, 45, 251);
-}
-
-h2 {
-    font-family: Georgia, 'Times New Roman', Times, serif;
-    text-shadow: 2px 2px 2px rgb(16, 16, 21);
-}
-
-#contact-section {
-    margin-left: 90%;
-    width: 5%;
-    margin-top: 10%;
-    position: fixed;
-    border-radius: 10px;
-}
-
-#contact-section nav {
-    float: right;
-}
-
-#contact-section li {
-    padding: 20px 2px;
-    list-style: none;
-}
-
-#whatsapp {
-    color: white;
-    background-color: rgb(36, 244, 36);
-    border-radius: 50%;
-}
-
-#facebook {
-    color: rgb(75, 75, 255);
-    background-color: antiquewhite;
-    border-radius: 50%;
-}
-
-article {
-    width: 70%;
-    margin: auto;
-    text-align: center;
-    color: aliceblue;
-    background-color: rgba(00, 00, 00, 0.40);
-    border-radius: 10px;
-}
-
-.parraf {
-    width: 90%;
-    margin: auto;
-    padding-bottom: 50px;
-}
-
-.palabras p {
-    font-size: 22px;
-    font-family: Georgia, 'Times New Roman', Times, serif;
-    text-shadow: 2px 2px 2px rgb(16, 16, 21);
-    text-align: justify;
-}
-
-h3 {
-    padding: 50px 0 20px 0;
-    font-size: 40px;
-    font-family: Algerian;
-    text-shadow: 5px 5px 5px rgb(16, 16, 21);
-}
-
-.fondo_1 {
-    width: 100%;
-    background-repeat: no-repeat;
-    background-image: url("../imagenes/imagen/materias\ primas.jpg");
-    background-size: cover;
-}
-
-img {
-    width: 100%;
-    border: #000 solid 2px;
-}
-
-#piepagina {
-    max-width: 100%;
-    font-size: 18px;
-    background: linear-gradient(45deg, rgb(36, 244, 36), rgb(0, 0, 0), rgb(36, 244, 36));
-}
-
-.desarrollo {
-    color: #000;
-    font-size: 10px;
-}
-
-@media (max-width: 767px) {
-
-    .title {
-    margin: -100px 0;
-    }
-
-    section {
-        padding: 0 30px;
-    }
-    
-}
-
-@media (max-width: 720px) {
-
-    #contact-section {
-        margin-top: 30%;
-    }
-
-    .title {
-    margin: -100px 0;
-    }
-
-    section {
-        padding: 0 30px;
-    }
-    
-}
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--fondo:#f3f6f1;--oscuro:#02271f;--verde:#5fe83a;--texto:#14231d}
+body{background:var(--fondo);color:var(--texto);font:1.05rem/1.6 system-ui,-apple-system,Roboto,sans-serif}
+a{color:#0b6b45}
+a:focus-visible{outline:3px solid #e0a100;outline-offset:2px}
+.barra{position:sticky;top:0;z-index:2;display:flex;flex-wrap:wrap;gap:.5rem;justify-content:space-between;align-items:center;padding:.6rem 1rem;background:var(--oscuro)}
+.marca{display:flex;align-items:center;gap:.5rem;color:#fff;text-decoration:none;font-weight:700}
+.barra nav{display:flex;gap:.2rem}
+.barra nav a{color:#fff;text-decoration:none;padding:.5rem .6rem;border-radius:6px}
+.barra nav a[aria-current]{color:var(--verde);font-weight:700}
+h1{font-size:clamp(1.9rem,5vw,3rem);line-height:1.15;margin-bottom:1rem}
+h2{margin:1.5rem 0 1rem;line-height:1.2}
+p{margin-bottom:1rem}
+.portada{display:grid;background:var(--oscuro);color:#fff}
+.portada>div{padding:2rem 1.25rem}
+.portada img{width:100%;height:100%;object-fit:cover}
+@media(min-width:850px){.portada{grid-template-columns:1fr 1.2fr;align-items:center}.portada>div{padding:3rem}}
+.botones{display:flex;flex-wrap:wrap;gap:.75rem}
+.boton{display:inline-block;background:var(--verde);color:var(--oscuro);border:2px solid var(--verde);border-radius:8px;padding:.7rem 1.2rem;font:inherit;font-weight:700;text-decoration:none;cursor:pointer}
+.boton.claro{background:transparent;color:inherit}
+.bloque{max-width:1000px;margin:0 auto;padding:1.5rem 1.25rem}
+.texto{max-width:640px}
+.rejilla{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
+article{display:flex;flex-direction:column;background:#fff;border-radius:12px;border-top:5px solid var(--verde);padding:1.25rem;box-shadow:0 2px 8px #0001}
+article a{margin-top:auto;font-weight:700}
+.nota{margin-top:1rem}
+address{font-style:normal;margin-bottom:1rem}
+footer{background:var(--oscuro);color:#fff;text-align:center;padding:1.5rem 1rem 5rem;margin-top:2rem;font-size:.9rem}
+footer p{margin:0}
+.flotante{position:fixed;right:1rem;bottom:1rem;background:#0b6b45;color:#fff;border-radius:99px;padding:.7rem 1.1rem;font-weight:700;text-decoration:none;box-shadow:0 3px 10px #0004}
