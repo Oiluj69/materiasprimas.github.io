@@ -14,3 +14,4 @@ HTML5 y CSS3
 Descarga el proyecto y abre `index.html` en el navegador. No necesita servidor.
 
 ## Autor
+Julio César Méndez Marante · [GitHub](https://github.com/Oiluj69)
